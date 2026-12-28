@@ -1,0 +1,66 @@
+{
+ "_type": "playlist",
+ "title": "Pygame Programming Tutorials",
+ "entries": [
+  {
+   "id": "i6xMBig-pP4",
+   "title": "Pygame Tutorial #1 - Basic Movement and Key Presses",
+   "url": "https://www.youtube.com/watch?v=i6xMBig-pP4",
+   "duration": 752
+  },
+  {
+   "id": "2-DNswzCkqk",
+   "title": "Pygame Tutorial #2 - Jumping and Boundaries",
+   "url": "https://www.youtube.com/watch?v=2-DNswzCkqk",
+   "duration": 888
+  },
+  {
+   "id": "UdsNBIzsmlI",
+   "title": "Pygame Tutorial #3 - Character Animation & Sprites",
+   "url": "https://www.youtube.com/watch?v=UdsNBIzsmlI",
+   "duration": 949
+  },
+  {
+   "id": "xfnRywBv5VM",
+   "title": "Pygame Tutorial #4 - Optimization & OOP",
+   "url": "https://www.youtube.com/watch?v=xfnRywBv5VM",
+   "duration": 629
+  },
+  {
+   "id": "PVY46hUp2EM",
+   "title": "Pygame Tutorial #5 - Projectiles",
+   "url": "https://www.youtube.com/watch?v=PVY46hUp2EM",
+   "duration": 1035
+  },
+  {
+   "id": "vc1pJ8XdZa0",
+   "title": "Pygame Tutorial #6 - Enemies",
+   "url": "https://www.youtube.com/watch?v=vc1pJ8XdZa0",
+   "duration": 878
+  },
+  {
+   "id": "1aGuhUFwvXA",
+   "title": "Pygame Tutorial #7 - Collision and Hit Boxes",
+   "url": "https://www.youtube.com/watch?v=1aGuhUFwvXA",
+   "duration": 971
+  },
+  {
+   "id": "JLUqOmE9veI",
+   "title": "Pygame Tutorial #8 - Scoring and Health Bars",
+   "url": "https://www.youtube.com/watch?v=JLUqOmE9veI",
+   "duration": 887
+  },
+  {
+   "id": "2BikxsbkuIU",
+   "title": "Pygame Tutorial #9 - Sound Effects, Music & More Collision",
+   "url": "https://www.youtube.com/watch?v=2BikxsbkuIU",
+   "duration": 857
+  },
+  {
+   "id": "PyblLBlpf0s",
+   "title": "Pygame Tutorial #10 - Finishing Touches & Next Steps",
+   "url": "https://www.youtube.com/watch?v=PyblLBlpf0s",
+   "duration": 472
+  }
+ ]
+}
